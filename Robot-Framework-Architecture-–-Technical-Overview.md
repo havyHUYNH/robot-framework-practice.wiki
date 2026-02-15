@@ -1,7 +1,6 @@
-Welcome to the robot-framework-practice wiki!
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Below is the <strong>technical English version</strong>, structured for repository Wiki documentation and intended for senior engineers and automation architects.</p><hr><h1>Robot Framework Architecture – Technical Overview</h1><h2>1. Library Architecture Overview</h2><p>Robot Framework (RF) is a <strong>keyword-driven test automation framework</strong>.<br>It does not directly control browsers, databases, or operating systems. Instead, it operates as a <strong>high-level orchestration engine</strong> that delegates execution to underlying libraries.</p><hr><h2>1.1 Architectural Hierarchy</h2><pre><code>Test Script (.robot)
+<!--StartFragment--><html><head></head><body><h2>1. Library Architecture Overview</h2><p>Robot Framework (RF) is a <strong>keyword-driven test automation framework</strong>.<br>It does not directly control browsers, databases, or operating systems. Instead, it operates as a <strong>high-level orchestration engine</strong> that delegates execution to underlying libraries.</p><hr><h2>1.1 Architectural Hierarchy</h2><pre><code>Test Script (.robot)
         ↓
 Application Keyword File (.robot)
         ↓
