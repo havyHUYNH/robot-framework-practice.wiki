@@ -1,0 +1,1 @@
+Refer to [Robot Framework User Guide](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#getting-started)
